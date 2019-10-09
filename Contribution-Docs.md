@@ -16,3 +16,4 @@ When contributing make sure to be very descriptive in the change you're requesti
 In order to help the community grow and develop further, we want to instill best coding practices starting from stage 1. Let's build something great!
 
 # How to get in contact
+if you have any questions about contributing please feel free to email us at zach@zcodesolutions.com
