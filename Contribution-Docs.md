@@ -1,6 +1,15 @@
 # Welcome
 Thanks so much for your interest in contributing to this project. zCode Solutions wants to leverage these projects for developers to bolster their portfolios and liven up the open-source community with projects from our Entrepreneur community. If you're interested in growing together with us please follow the below instructions and let us know if you have any questions
 
+# Technical Requirements
+In order to make a substantial contribution to the project, we ask that you have some experience in the below technologies. If you are inexperienced in the below technologies and still wish to contribute you may make recommended format changes, rewording changes to the README, Contribution Docs, User Stories, Project scope and any other noncode related pull requests.
+
+1. React.js
+2. Google Firebase
+3. Docker
+4. Node.js
+5. Express webserver
+
 # Setting up your env
 
 # How to file bug report
