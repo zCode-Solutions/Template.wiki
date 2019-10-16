@@ -11,6 +11,8 @@ In order to make a substantial contribution to the project, we ask that you have
 5. Express webserver
 
 # Setting up your env
+1. Download VS Code
+2. Download the extensions: Docker, Docker Explorer, and Docker Workspace
 
 # How to file bug report
 If you've noticed a bug or have a question search the issue tracker and see if someone else in the community has created a ticket and if not go ahead and create one!
