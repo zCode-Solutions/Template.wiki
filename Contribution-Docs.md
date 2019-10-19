@@ -24,11 +24,11 @@ If this is an issue you believe you can fix the fork the repo and create a branc
 # Types of Contributions 
 When contributing make sure to be very descriptive in the change you're requesting and within your code as well. If there are no comments describing what your change includes then a code review will not take place.
 
-In order to help the community grow and develop further, we want to instill best coding practices starting from stage 1. Let's build something great!
-
 Format change requests: Is our code missing documentation? help us by adding a few comments that explain what's going on.
 
 New Feature additions: See a feature you think that would be cool and there is no user story out there? Submit an issue report subject with [NEW FEATURE] and explain how we can help our user base.
+
+In order to help the community grow and develop further, we want to instill best coding practices starting from stage 1. Let's build something great!
 
 # How to get in contact
 if you have any questions about contributing please feel free to email us at zach@zcodesolutions.com
